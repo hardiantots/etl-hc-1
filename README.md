@@ -18,3 +18,5 @@ Menggunakan beberapa tools utama yaitu:
   - Cloud Bucket
   - Google BigQuery (SQL)
   - Python
+
+![Proses](img_docs/alur_proses.png)
